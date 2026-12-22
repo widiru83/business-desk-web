@@ -1,4 +1,4 @@
-const CACHE_NAME = 'business-desk-web-v3';
+const CACHE_NAME = 'business-desk-web-v4';
 const SHELL_URLS = [
   './',
   './index.html',

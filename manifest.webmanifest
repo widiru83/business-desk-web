@@ -4,7 +4,7 @@
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f4f6f9",
-  "theme_color": "#1d4ed8",
+  "theme_color": "#e8590c",
   "description": "Local-first, offline-first integrated ERP, SCM & Accounting PWA by Widiru Studio.",
   "icons": [
     {
