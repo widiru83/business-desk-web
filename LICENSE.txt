@@ -1,0 +1,7 @@
+Business Desk Web Edition — Proprietary Free-to-Use License
+Copyright (c) 2026 Widiru Studio. All Rights Reserved.
+
+1. Grant of Use: Widiru Studio grants you a non-exclusive, non-transferable, revocable license to access and use the compiled Business Desk Web Edition static application at no charge for personal or internal business evaluation.
+2. Restrictions: You may not redistribute, resell, sublicense, rebrand, white-label, mirror, or host modified or unmodified copies of this compiled bundle without prior written permission from Widiru Studio. Source code remains private and proprietary.
+3. Commercial Enterprise Edition: Multi-user, self-hosted server, and organizational RBAC deployments require a separate commercial Enterprise Edition license from Widiru Studio.
+4. Disclaimer: Provided "AS IS" without warranty of any kind.
