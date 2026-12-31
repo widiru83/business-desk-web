@@ -1,8 +1,9 @@
-const CACHE_NAME = 'business-desk-web-v4';
+const CACHE_NAME = 'business-desk-web-v5';
 const SHELL_URLS = [
   './',
   './index.html',
   './manifest.webmanifest',
+  './splash-hero.jpg',
   './icons/icon-192.png',
   './icons/icon-512.png',
 ];
