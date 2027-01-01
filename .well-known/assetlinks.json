@@ -5,7 +5,8 @@
       "namespace": "android_app",
       "package_name": "com.widirustudio.businessdesk",
       "sha256_cert_fingerprints": [
-        "5C:B4:D4:8B:0E:27:83:00:5E:23:0D:63:2D:FC:C9:80:21:D8:CD:52:3E:B9:BF:0B:E0:30:84:66:30:D2:04:DB"
+        "5C:B4:D4:8B:0E:27:83:00:5E:23:0D:63:2D:FC:C9:80:21:D8:CD:52:3E:B9:BF:0B:E0:30:84:66:30:D2:04:DB",
+        "FC:73:65:0A:C3:17:FC:7A:51:B9:82:02:AE:A5:94:DF:08:E0:DC:96:19:A4:85:AF:B7:FB:2A:28:A8:1D:23:87"
       ]
     }
   }
